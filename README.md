@@ -17,7 +17,7 @@ I'm a software engineer in Istanbul and a 2026 Computer Science and Engineering 
 - 🧠 **Interested in:** LLM apps, privacy-aware AI, developer tools
 - 🌱 **Learning:** Korean and Japanese
 - 🏺 **Off screen:** ceramics, photography, animals and travel
-- 💫 **Open to:** software engineering roles in AI or full-stack, face to face in Turkey or remote
+- 💫 **Open to:** software engineering roles in AI or full-stack, on-site or remote
 
 ### Featured projects
 
@@ -48,8 +48,8 @@ I'm a software engineer in Istanbul and a 2026 Computer Science and Engineering 
 ### GitHub stats
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=hilalsay&show_icons=true&hide_border=true&theme=default&title_color=7F7FD5&icon_color=86A8E7&count_private=true" alt="Hilal's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hilalsay&layout=compact&hide_border=true&title_color=7F7FD5" alt="Top languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=hilalsay&show_icons=true&hide_border=true&theme=default&title_color=7F7FD5&icon_color=86A8E7&count_private=true&hide_rank=true" alt="Hilal's GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hilalsay&layout=compact&hide_border=true&title_color=7F7FD5&hide=html,jupyter%20notebook" alt="Top languages" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:91EAE4,50:86A8E7,100:7F7FD5&height=90&section=footer" width="100%" alt="" />
