@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F7FD5,50:86A8E7,100:91EAE4&height=170&section=header&text=Hi,%20I'm%20Hilal&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20LLM%20apps%20%C2%B7%20Full-stack&descSize=16&descAlignY=60" width="100%" alt="Hi, I'm Hilal" />
 
-<a href="https://hilalsay.com.tr"><img src="https://img.shields.io/badge/Portfolio-7F7FD5?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://hilalsay.com.tr/en"><img src="https://img.shields.io/badge/Portfolio-7F7FD5?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/hilal-a-8ba092225/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:hilalsaydogdu09@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://lifeplanner.hilalsay.com.tr"><img src="https://img.shields.io/badge/Life%20Planner-try%20it-86A8E7?style=flat-square" alt="Try Life Planner" /></a>
